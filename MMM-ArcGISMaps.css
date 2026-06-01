@@ -1,0 +1,30 @@
+/* MMM-ArcGISMaps — Module Styles
+ *
+ * The map renders directly in the MagicMirror DOM (no iframe).
+ * The ArcGIS SDK dark theme CSS is loaded via getStyles() from the ESM CDN.
+ * These rules handle the wrapper, the map container, and error states.
+ */
+
+/* ── Wrapper ──────────────────────────────────────────────────────────────── */
+.mmm-arcgis-wrapper {
+  display: block;
+  overflow: hidden;
+  border-radius: 4px;
+  /* Subtle border so the map region is visible against the mirror background */
+  outline: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* ── Map container — must fill the wrapper for MapView to size correctly ──── */
+.mmm-arcgis-map {
+  width: 100%;
+  height: 100%;
+}
+
+/* ── Error state ─────────────────────────────────────────────────────────── */
+.mmm-arcgis-error {
+  color: #ff6b6b;
+  font-family: sans-serif;
+  font-size: 13px;
+  padding: 12px;
+  text-align: center;
+}
